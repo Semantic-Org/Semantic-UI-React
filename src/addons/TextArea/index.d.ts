@@ -1,1 +1,7 @@
-export { default, TextAreaProps, StrictTextAreaProps } from './TextArea'
+export {
+  default,
+  TextAreaProps,
+  StrictTextAreaProps,
+  TextAreaOnChangeData,
+  TextAreaOnInputData,
+} from './TextArea'

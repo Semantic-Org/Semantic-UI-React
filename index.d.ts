@@ -27,6 +27,8 @@ export {
   default as TextArea,
   TextAreaProps,
   StrictTextAreaProps,
+  TextAreaOnChangeData,
+  TextAreaOnInputData,
 } from './dist/commonjs/addons/TextArea'
 export {
   default as TransitionablePortal,
